@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal Sosiologi UNJ</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --primary:#0f172a;
+    --secondary:#1e3a8a;
+    --accent:#f59e0b;
+    --light:#f8fafc;
+    --white:#ffffff;
+    --shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fb;
+    color:#334155;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(15,23,42,.95);
+    backdrop-filter:blur(10px);
+    z-index:999;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:20px;
+    display:block;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:var(--accent);
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:80px 20px;
+    color:white;
+    background:
+    linear-gradient(rgba(15,23,42,.75),rgba(15,23,42,.75)),
+    url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1600');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:20px;
+}
+
+.marquee{
+    background:rgba(255,255,255,.15);
+    padding:12px;
+    border-radius:10px;
+}
+
+section{
+    padding:90px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:2.5rem;
+    color:var(--primary);
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.stat{
+    background:white;
+    text-align:center;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+}
+
+.stat h3{
+    font-size:2rem;
+    color:var(--secondary);
+}
+
+.book-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.book{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+}
+
+.book a{
+    color:var(--secondary);
+    text-decoration:none;
+}
+
+.timeline{
+    max-width:900px;
+    margin:auto;
+}
+
+.timeline-item{
+    background:white;
+    margin-bottom:20px;
+    padding:25px;
+    border-left:6px solid var(--accent);
+    border-radius:10px;
+    box-shadow:var(--shadow);
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.about{
+    background:white;
+    border-radius:25px;
+    padding:40px;
+    box-shadow:var(--shadow);
+    max-width:900px;
+    margin:auto;
+}
+
+.about h3{
+    margin-bottom:15px;
+    color:var(--secondary);
+}
+
+footer{
+    background:var(--primary);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+</style>
+</head>
+<body>
+
+<nav>
+<ul>
+<li><a href="#home">Beranda</a></li>
+<li><a href="#mahasiswa">Mahasiswa</a></li>
+<li><a href="#buku">Buku</a></li>
+<li><a href="#materi">Materi</a></li>
+<li><a href="#kegiatan">Kegiatan</a></li>
+<li><a href="#tentang">Tentang Saya</a></li>
+</ul>
+</nav>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Portal Sosiologi UNJ</h1>
+<p>
+Media informasi mahasiswa Program Studi Sosiologi
+Universitas Negeri Jakarta
+</p>
+
+<div class="marquee">
+<marquee>
+Selamat Datang • Data Mahasiswa • Buku Referensi • Materi Kuliah • Kegiatan Mahasiswa • Program Studi Sosiologi UNJ
+</marquee>
+</div>
+</div>
+</section>
+
+<section>
+<div class="section-title">
+<h2>Profil Singkat Program Studi</h2>
+</div>
+
+<div class="stats">
+<div class="stat">
+<h3>500+</h3>
+<p>Mahasiswa Aktif</p>
+</div>
+
+<div class="stat">
+<h3>20+</h3>
+<p>Dosen Pengajar</p>
+</div>
+
+<div class="stat">
+<h3>15+</h3>
+<p>Komunitas Mahasiswa</p>
+</div>
+
+<div class="stat">
+<h3>100+</h3>
+<p>Kegiatan Akademik</p>
+</div>
+</div>
+</section>
+
+<section id="mahasiswa">
+<div class="section-title">
+<h2>Data Mahasiswa</h2>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://randomuser.me/api/portraits/women/44.jpg">
+<div class="card-content">
+<h3>Aulia Rahma</h3>
+<p>NIM: 1407623001</p>
+<p>Hobi: Membaca dan Menulis</p>
+<p>Motto: Menjadi pribadi yang bermanfaat.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://randomuser.me/api/portraits/men/32.jpg">
+<div class="card-content">
+<h3>Rizky Pratama</h3>
+<p>NIM: 1407623002</p>
+<p>Hobi: Fotografi</p>
+<p>Motto: Belajar tanpa batas.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://randomuser.me/api/portraits/women/24.jpg">
+<div class="card-content">
+<h3>Nadia Putri</h3>
+<p>NIM: 1407623003</p>
+<p>Hobi: Traveling</p>
+<p>Motto: Berani mencoba hal baru.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://randomuser.me/api/portraits/men/14.jpg">
+<div class="card-content">
+<h3>Dimas Saputra</h3>
+<p>NIM: 1407623004</p>
+<p>Hobi: Musik</p>
+<p>Motto: Kerja keras mengalahkan bakat.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://randomuser.me/api/portraits/women/18.jpg">
+<div class="card-content">
+<h3>Salsa Nabila</h3>
+<p>NIM: 1407623005</p>
+<p>Hobi: Public Speaking</p>
+<p>Motto: Tetap rendah hati.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="buku">
+<div class="section-title">
+<h2>Buku Referensi Sosiologi</h2>
+</div>
+
+<div class="book-grid">
+
+<div class="book">
+<h3>Pengantar Sosiologi</h3>
+<p>Soerjono Soekanto</p>
+</div>
+
+<div class="book">
+<h3>Sosiologi Suatu Pengantar</h3>
+<p>Soerjono Soekanto</p>
+</div>
+
+<div class="book">
+<h3>The Sociological Imagination</h3>
+<p>C. Wright Mills</p>
+</div>
+
+<div class="book">
+<h3>Social Theory</h3>
+<p>George Ritzer</p>
+</div>
+
+<div class="book">
+<h3>Modernity and Self Identity</h3>
+<p>Anthony Giddens</p>
+</div>
+
+</div>
+</section>
+
+<section id="materi">
+<div class="section-title">
+<h2>Materi Kuliah</h2>
+</div>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Pengantar Sosiologi</h3>
+<p>
+Sosiologi adalah ilmu yang mempelajari hubungan sosial,
+interaksi manusia, kelompok sosial, serta perubahan sosial
+dalam masyarakat.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>Objek Kajian Sosiologi</h3>
+<p>
+Mempelajari masyarakat, struktur sosial,
+institusi sosial, budaya, serta fenomena sosial.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>Interaksi Sosial</h3>
+<p>
+Interaksi sosial merupakan hubungan timbal balik
+antar individu maupun kelompok dalam masyarakat.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="kegiatan">
+<div class="section-title">
+<h2>Kegiatan Mahasiswa</h2>
+</div>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=800">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800">
+<img src="https://images.unsplash.com/photo-1515169067868-5387ec356754?w=800">
+<img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800">
+<img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?w=800">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800">
+
+</div>
+</section>
+
+<section id="tentang">
+<div class="section-title">
+<h2>Tentang Saya</h2>
+</div>
+
+<div class="about">
+<h3>Rio</h3>
+
+<p><strong>Universitas:</strong> Universitas Negeri Jakarta</p>
+<p><strong>Program Studi:</strong> Sosiologi</p>
+
+<br>
+
+<p>
+Saya adalah mahasiswa Program Studi Sosiologi Universitas Negeri Jakarta
+yang memiliki ketertarikan pada penelitian sosial, perubahan sosial,
+serta perkembangan masyarakat di era digital.
+Website ini dibuat sebagai media pembelajaran sekaligus memenuhi tugas
+pembuatan website menggunakan Google Sites.
+</p>
+
+<br>
+
+<p>Email: emailanda@unj.ac.id</p>
+<p>Instagram: @usernameanda</p>
+
+</div>
+</section>
+
+<footer>
+© 2026 Portal Mahasiswa Sosiologi UNJ
+</footer>
+
+</body>
+</html>
